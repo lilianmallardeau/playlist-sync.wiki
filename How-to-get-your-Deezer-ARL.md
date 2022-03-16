@@ -1,0 +1,1 @@
+See https://github.com/nathom/streamrip/wiki/Finding-Your-Deezer-ARL-Cookie
